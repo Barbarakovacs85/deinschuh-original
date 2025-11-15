@@ -1,0 +1,48 @@
+{
+  "home_title": "Üdvözlünk a DeinSchuh oldalán!",
+  "home_text": "Fedezd fel az innovatív cipő testreszabást. Válaszd ki a saját stílusod, színeidet és formádat, hogy a cipőd igazán egyedi legyen.",
+  "nav_home": "Főoldal",
+  "nav_about": "Bemutatkozás",
+  "nav_contact": "Kapcsolat",
+  "nav_customize": "Testreszabás",
+  
+  "contact": {
+    "title": "Kapcsolatfelvétel",
+    "description": "Ha bármi kérdésed van kérlek vedd fel velünk a kapcsolatot.",
+    "address": {
+      "title": "Cím",
+      "text": "405544 Sugar Camp Road, Owatonna, Minnesota, 154564123"
+    },
+    "phone": {
+      "title": "Telefon",
+      "text": "125-548-9526548"
+    },
+    "email": {
+      "title": "E-mail",
+      "text": "deinschue@gmail.com"
+    },
+    "social": {
+      "title": "Lépj kapcsolatba velünk"
+    },
+    "form": {
+      "title": "Üzenetküldés",
+      "name": "Teljes név",
+      "email": "Email",
+      "message": "Ide írd az üzenetet...",
+      "send": "Küldés"
+    }
+  },
+    "customize": {
+    "white_shoes": "Fehér talpú cipők",
+    "black_shoes": "Fekete talpú cipők",
+    "select_size": "Méret választás",
+    "order_modal_title": "Rendelés",
+    "size": "Méret",
+    "choose_size": "Kérlek válassz méretet!",
+    "name": "Név",
+    "email": "E-mail",
+    "accept_terms": "Elfogadom a feltételeket",
+    "order_button": "Megrendelem",
+    "cancel_button": "Mégse"
+  }
+}

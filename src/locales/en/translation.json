@@ -1,0 +1,49 @@
+{
+  "home_title": "Welcome to DeinSchuh!",
+  "home_text": "Discover innovative shoe customization. Choose your style, colors, and shape to make your shoes truly unique.",
+  "nav_home": "Home",
+  "nav_about": "About",
+  "nav_contact": "Contact",
+  "nav_customize": "Customize",
+
+  "contact": {
+    "title": "Contact Us",
+    "description": "If you have any questions, please get in touch with us.",
+    "address": {
+      "title": "Address",
+      "text": "405544 Sugar Camp Road, Owatonna, Minnesota, 154564123"
+    },
+    "phone": {
+      "title": "Phone",
+      "text": "125-548-9526548"
+    },
+    "email": {
+      "title": "Email",
+      "text": "deinschue@gmail.com"
+    },
+    "social": {
+      "title": "Connect with us"
+    },
+    "form": {
+      "title": "Send Message",
+      "name": "Full Name",
+      "email": "Email",
+      "message": "Type your message here...",
+      "send": "Send"
+    }
+  },
+
+  "customize": {
+    "white_shoes": "White Soled Shoes",
+    "black_shoes": "Black Soled Shoes",
+    "select_size": "Select Size",
+    "order_modal_title": "Order",
+    "size": "Size",
+    "choose_size": "Please choose a size!",
+    "name": "Name",
+    "email": "Email",
+    "accept_terms": "I accept the terms",
+    "order_button": "Order Now",
+    "cancel_button": "Cancel"
+  }
+}

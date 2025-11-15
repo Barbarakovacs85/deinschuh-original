@@ -1,0 +1,49 @@
+{
+  "home_title": "Willkommen bei DeinSchuh!",
+  "home_text": "Entdecke die innovative Schuhanpassung. Wähle deinen eigenen Stil, Farben und Form, um deine Schuhe wirklich einzigartig zu machen.",
+  "nav_home": "Startseite",
+  "nav_about": "Über uns",
+  "nav_contact": "Kontakt",
+  "nav_customize": "Anpassen",
+
+  "contact": {
+    "title": "Kontakt",
+    "description": "Wenn Sie Fragen haben, kontaktieren Sie uns bitte.",
+    "address": {
+      "title": "Adresse",
+      "text": "405544 Sugar Camp Road, Owatonna, Minnesota, 154564123"
+    },
+    "phone": {
+      "title": "Telefon",
+      "text": "125-548-9526548"
+    },
+    "email": {
+      "title": "E-Mail",
+      "text": "deinschue@gmail.com"
+    },
+    "social": {
+      "title": "Kontaktieren Sie uns"
+    },
+    "form": {
+      "title": "Nachricht senden",
+      "name": "Vollständiger Name",
+      "email": "E-Mail",
+      "message": "Schreiben Sie hier Ihre Nachricht...",
+      "send": "Senden"
+    }
+  },
+
+  "customize": {
+    "white_shoes": "Schuhe mit weißer Sohle",
+    "black_shoes": "Schuhe mit schwarzer Sohle",
+    "select_size": "Größe auswählen",
+    "order_modal_title": "Bestellung",
+    "size": "Größe",
+    "choose_size": "Bitte wählen Sie eine Größe!",
+    "name": "Name",
+    "email": "E-Mail",
+    "accept_terms": "Ich akzeptiere die Bedingungen",
+    "order_button": "Jetzt bestellen",
+    "cancel_button": "Abbrechen"
+  }
+}
